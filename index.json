@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "HT",
+  "name": "Haiti"
+ },
+ "at": "2026-12-07T19:37:12Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 42559,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12116,
+   "bytes": 899754,
+   "south": 17.615,
+   "north": 18.5461
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12378,
+   "bytes": 899744,
+   "south": 18.546,
+   "north": 18.6712
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12020,
+   "bytes": 899755,
+   "south": 18.6711,
+   "north": 19.6168
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 6045,
+   "bytes": 471315,
+   "south": 19.6167,
+   "north": 20.0893
+  }
+ ],
+ "bytes": 3170568,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 5252,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 5252,
+    "bytes": 352545,
+    "south": 18.0234,
+    "north": 20.0893
+   }
+  ],
+  "bytes": 352545,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ht",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 4077
+}
