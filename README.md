@@ -79,7 +79,91 @@ The cities and towns this repository names — **24 cities**, **122 towns** and 
 | Cayes-Jacmel | town | 18.2313 | -72.3965 |
 | Cerca-la-Source | town | 19.1660 | -71.7905 |
 | Chalon | town | 18.4101 | -73.0897 |
-
-The other 86 towns are in the same files, in name order within their part.
+| Chansolme | town | 19.8796 | -72.8359 |
+| Chardonnières | town | 18.2741 | -74.1625 |
+| Cité Soleil | town | 18.5784 | -72.3355 |
+| Colline des Chênes | town | 18.2403 | -71.9051 |
+| collines des chenes | town | 18.2383 | -71.9062 |
+| Colonia Japonesa | town | 19.5850 | -71.7185 |
+| Corail | town | 18.5670 | -73.8893 |
+| Côteaux | town | 18.2063 | -74.0401 |
+| Dame-Marie | town | 18.5613 | -74.4190 |
+| Deschapelles | town | 19.0749 | -72.4907 |
+| Desdunes | town | 19.2955 | -72.6461 |
+| Dessalines | town | 19.2613 | -72.5170 |
+| Dlemeche | town | 19.1966 | -72.4891 |
+| Dondon | town | 19.5274 | -72.2427 |
+| Dérac | town | 19.6551 | -71.8147 |
+| Ennery | town | 19.4846 | -72.4849 |
+| Fond-des-Blancs | town | 18.2773 | -73.1256 |
+| Fonds-des-Nègres | town | 18.3588 | -73.2411 |
+| Fonds-Parisien | town | 18.5067 | -71.9818 |
+| Fonds-Verrettes | town | 18.3939 | -71.8558 |
+| Ganthier | town | 18.5320 | -72.0679 |
+| Grand-Bassin | town | 19.5769 | -71.9369 |
+| Grand-Gosier | town | 18.1850 | -71.9174 |
+| Grand-Goâve | town | 18.4282 | -72.7682 |
+| Grande Caille | town | 18.3525 | -73.1179 |
+| Grande-Rivière-du-Nord | town | 19.5778 | -72.1693 |
+| Grande-Saline | town | 19.2461 | -72.7738 |
+| Gros-Morne | town | 19.6704 | -72.6746 |
+| Jean-Rabel | town | 19.8557 | -73.1924 |
+| Jeanton | town | 19.0749 | -72.7077 |
+| Jeanton I | town | 19.0839 | -72.7191 |
+| L'Asile | town | 18.3844 | -73.4144 |
+| L'Estère | town | 19.3031 | -72.6102 |
+| La Chapelle | town | 18.9115 | -72.3120 |
+| Lascahobas | town | 18.8299 | -71.9358 |
+| Le Borgne | town | 19.8451 | -72.5232 |
+| Les Anglais | town | 18.3062 | -74.2170 |
+| Liancourt | town | 19.1263 | -72.5409 |
+| Limbé | town | 19.7064 | -72.4029 |
+| Limonade | town | 19.6704 | -72.1242 |
+| Los Arroyos | town | 18.2383 | -71.7527 |
+| Los arroyos | town | 18.2406 | -71.7520 |
+| Mapou | town | 18.2559 | -71.9526 |
+| mapou | town | 18.2622 | -71.9576 |
+| Marchand Déssalines | town | 19.2655 | -72.5281 |
+| Mare-Rouge | town | 19.8020 | -73.2571 |
+| Marigot | town | 18.2312 | -72.3235 |
+| Marmelade | town | 19.5174 | -72.3619 |
+| Maïssade | town | 19.1748 | -72.1396 |
+| Milot | town | 19.6079 | -72.2148 |
+| Mirebalais | town | 18.8344 | -72.1048 |
+| Mombin-Crochu | town | 19.3698 | -71.9824 |
+| Mont-Organisé | town | 19.4097 | -71.7811 |
+| Moron | town | 18.5602 | -74.2581 |
+| Môle-Saint-Nicolas | town | 19.8070 | -73.3766 |
+| Pedro Santana | town | 19.1040 | -71.6960 |
+| Pepillo Salcedo | town | 19.7020 | -71.7505 |
+| Perches | town | 19.5218 | -71.9227 |
+| Pestel | town | 18.5421 | -73.7921 |
+| Petit-Goâve | town | 18.4327 | -72.8654 |
+| Petit-Trou-de-Nippes | town | 18.5260 | -73.5081 |
+| Petite-Rivière-de-l'Artibonite | town | 19.1228 | -72.4798 |
+| Pignon | town | 19.3371 | -72.1158 |
+| Plaisance | town | 19.5981 | -72.4704 |
+| Pointe-à-Raquette | town | 18.7850 | -73.0605 |
+| Pont-Sondé | town | 19.1495 | -72.6156 |
+| Port-Salut | town | 18.0768 | -73.9181 |
+| Port-à-Piment | town | 18.2502 | -74.0962 |
+| Quartier-Morin | town | 19.6972 | -72.1578 |
+| Ranquitte | town | 19.4132 | -72.0834 |
+| Saint-Louis-du-Nord | town | 19.9334 | -72.7209 |
+| Saint-Louis-du-Sud | town | 18.2625 | -73.5461 |
+| Saint-Michel-du-Sud | town | 18.3753 | -73.1105 |
+| Saint-Raphaël | town | 19.4393 | -72.1994 |
+| Sainte-Suzanne | town | 19.5835 | -72.0891 |
+| Terre-Neuve | town | 19.6007 | -72.7816 |
+| Terrier-Rouge | town | 19.6373 | -71.9545 |
+| Thiotte | town | 18.2443 | -71.8420 |
+| Thomassique | town | 19.0817 | -71.8406 |
+| Thomazeau | town | 18.6521 | -72.0938 |
+| Thomonde | town | 19.0170 | -71.9598 |
+| Tilory | town | 19.2355 | -71.6832 |
+| Trou-du-Nord | town | 19.6168 | -72.0249 |
+| Vallières | town | 19.4353 | -71.9208 |
+| Verrettes | town | 19.0508 | -72.4674 |
+| Étroits | town | 18.8628 | -72.9488 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
