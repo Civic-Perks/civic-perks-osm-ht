@@ -4,61 +4,70 @@
   "iso": "HT",
   "name": "Haiti"
  },
- "at": "2026-12-07T19:37:12Z",
+ "at": "2026-12-23T08:32:22Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 42559,
+ "count": 42586,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 12116,
-   "bytes": 899754,
+   "count": 12114,
+   "bytes": 899747,
    "south": 17.615,
-   "north": 18.5461
+   "north": 18.546
   },
   {
    "file": "places/part-0002.json",
-   "count": 12378,
-   "bytes": 899744,
-   "south": 18.546,
-   "north": 18.6712
+   "count": 12376,
+   "bytes": 899741,
+   "south": 18.5459,
+   "north": 18.6709
   },
   {
    "file": "places/part-0003.json",
-   "count": 12020,
-   "bytes": 899755,
-   "south": 18.6711,
-   "north": 19.6168
+   "count": 12025,
+   "bytes": 899737,
+   "south": 18.6708,
+   "north": 19.6165
   },
   {
    "file": "places/part-0004.json",
-   "count": 6045,
-   "bytes": 471315,
-   "south": 19.6167,
+   "count": 6071,
+   "bytes": 473454,
+   "south": 19.6164,
    "north": 20.0893
   }
  ],
- "bytes": 3170568,
+ "bytes": 3172679,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 5252,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 5256,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 5252,
-    "bytes": 352545,
+    "count": 5256,
+    "bytes": 352804,
     "south": 18.0234,
     "north": 20.0893
    }
   ],
-  "bytes": 352545,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 352804
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T08:32:22Z",
+  "count": 220,
+  "routes": 81,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-ht",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 4077
+ "cells": 4024
 }

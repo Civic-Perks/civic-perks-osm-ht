@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "HT",
+  "name": "Haiti"
+ },
+ "at": "2026-12-23T08:32:22Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 220,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 220,
+   "bytes": 22506,
+   "south": 17.615,
+   "north": 19.7916
+  }
+ ],
+ "bytes": 22506,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 81,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 81,
+    "bytes": 10464
+   }
+  ],
+  "bytes": 10464,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

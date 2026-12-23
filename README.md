@@ -4,8 +4,9 @@ The named places and the cities of **Haiti** (HT), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 42,559 places in 4 part(s) of this repository
-- 5,252 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 42,586 places in 4 part(s) of this repository
+- 5,256 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 220 transport stops and 81 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **24 cities**, **122 towns** and 5,106 smaller settlements, 5,252 rows in all:
+The cities and towns this repository names — **24 cities**, **123 towns** and 5,109 smaller settlements, 5,256 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -38,11 +39,12 @@ The cities and towns this repository names — **24 cities**, **122 towns** and 
 | Pedernales | city | 18.0372 | -71.7442 |
 | Port-au-Prince | city | 18.5473 | -72.3396 |
 | Port-de-Paix | city | 19.9390 | -72.8308 |
-| Pétion-Ville | city | 18.5132 | -72.2860 |
+| Pétion-Ville | city | 18.5134 | -72.2869 |
 | Saint-Marc | city | 19.1020 | -72.6995 |
 | Saint-Michel-de-l'Attalaye | city | 19.3740 | -72.3332 |
 | Sainte Anne | city | 19.6093 | -72.6165 |
 | Tabarre | city | 18.5620 | -72.2507 |
+| Abricots | town | 18.6471 | -74.3074 |
 | Acul-du-Nord | town | 19.6822 | -72.3184 |
 | Anse-d'Hainault | town | 18.4859 | -74.4519 |
 | Anse-Rouge | town | 19.6320 | -73.0551 |
@@ -60,7 +62,7 @@ The cities and towns this repository names — **24 cities**, **122 towns** and 
 | Bannique | town | 19.0865 | -72.6901 |
 | Baradères | town | 18.4829 | -73.6387 |
 | Bas-Limbé | town | 19.7700 | -72.3832 |
-| Bassin-Bleu | town | 19.7805 | -72.7992 |
+| Bassin-Bleu | town | 19.7811 | -72.8003 |
 | Belladère | town | 18.8660 | -71.7636 |
 | Belle-Anse | town | 18.2383 | -72.0662 |
 | Beraca | town | 19.9469 | -72.7757 |
@@ -81,7 +83,7 @@ The cities and towns this repository names — **24 cities**, **122 towns** and 
 | Chalon | town | 18.4101 | -73.0897 |
 | Chansolme | town | 19.8796 | -72.8359 |
 | Chardonnières | town | 18.2741 | -74.1625 |
-| Cité Soleil | town | 18.5784 | -72.3355 |
+| Cité Soleil | town | 18.5779 | -72.3355 |
 | Colline des Chênes | town | 18.2403 | -71.9051 |
 | collines des chenes | town | 18.2383 | -71.9062 |
 | Colonia Japonesa | town | 19.5850 | -71.7185 |
@@ -140,7 +142,7 @@ The cities and towns this repository names — **24 cities**, **122 towns** and 
 | Pestel | town | 18.5421 | -73.7921 |
 | Petit-Goâve | town | 18.4327 | -72.8654 |
 | Petit-Trou-de-Nippes | town | 18.5260 | -73.5081 |
-| Petite-Rivière-de-l'Artibonite | town | 19.1228 | -72.4798 |
+| Petite Rivière | town | 19.1241 | -72.4814 |
 | Pignon | town | 19.3371 | -72.1158 |
 | Plaisance | town | 19.5981 | -72.4704 |
 | Pointe-à-Raquette | town | 18.7850 | -73.0605 |
